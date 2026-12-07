@@ -119,3 +119,26 @@ other than the placeholder.
 - **Button text.** `yg_login` labels the button "Log in with MyYukon". Its
   French version is an interface translation of that string, set on each
   site.
+
+## YG Feedback as a Service for Drupal
+
+The `yg_feedback` module (package `ytgov/yg-drupal-feedback`, required by the
+base) adds the Government of Yukon "Feedback as a service" link: a block that
+opens eServices' feedback form, which sends responses to the department's
+SharePoint list. It's enabled, and its block is placed in
+Olivero's footer, but it shows nothing until the site sets its service name.
+The status report warns until then.
+
+For a new site:
+
+1. Ask eServices to add the service to the Services Inventory (English and
+   French names, department) and to check the department's SharePoint list.
+2. Set the names, exactly as in the inventory, the style (minimal or
+   detailed) and how the form opens (a popup window with the page dimmed for
+   now; a modal once the forms server allows framing) at
+   `/admin/config/services/feedback`.
+3. Place the block in the site's own theme, style it (custom properties,
+   classes or extra classes), and export the config.
+
+The details, including the CSS custom properties, are in
+the module's [README](https://github.com/ytgov/yg-drupal-feedback#readme).
