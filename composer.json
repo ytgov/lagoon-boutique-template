@@ -54,6 +54,13 @@
         "sort-packages": true,
         "platform": {
             "php": "8.4.0"
+        },
+        "audit": {
+            "ignore": {
+                "PKSA-6wck-thwd-6py1": "masterminds/html5: no Drupal core allows the fixed 2.13.1 yet. Muted in the base's .github/security-mutes until 2027-01-11.",
+                "PKSA-c9ft-2xk7-hwc7": "masterminds/html5: no Drupal core allows the fixed 2.13.x yet. Muted in the base's .github/security-mutes until 2027-01-11.",
+                "PKSA-j9pz-585s-n1x9": "masterminds/html5: no Drupal core allows the fixed 2.13.x yet. Muted in the base's .github/security-mutes until 2027-01-11."
+            }
         }
     }
 }
